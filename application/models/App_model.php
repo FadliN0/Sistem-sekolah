@@ -120,7 +120,7 @@ class App_model extends CI_Model {
         return $query->num_rows() > 0;
     }
 
-    // ============ DASHBOARD AKADEMIK METHODS (TAMBAHAN MINIMAL) ============
+
     
     // Method untuk mendapatkan siswa aktif saja
     public function get_siswa_aktif() {
